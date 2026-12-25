@@ -3,7 +3,6 @@ require_once __DIR__ . '/../includes/config.php';
 require_once __DIR__ . '/../includes/fonctions.php';
 exigerAdmin();
 
-
 function imageAdmin(string $img): string {
     return preg_match('#^https?://#', $img) ? $img : '../' . $img;
 }

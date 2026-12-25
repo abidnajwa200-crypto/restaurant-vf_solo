@@ -17,4 +17,5 @@ desktop.ini
 # Fichiers de configuration contenant de VRAIS mots de passe
 includes/config.local.php
 
-
+# Images uploadées via l'admin (le dossier pics/ reste dans le dépôt grâce à .gitkeep)
+pics/plat_*
