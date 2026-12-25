@@ -1,0 +1,21 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Réglages de l'éditeur
+.vscode/
+.idea/
+
+# Journaux et fichiers temporaires
+*.log
+*.tmp
+
+# Dépendances installées avec Composer (si vous en utilisez)
+/vendor/
+
+# Fichiers de configuration contenant de VRAIS mots de passe
+includes/config.local.php
+
+# Images uploadées via l'admin (le dossier pics/ reste dans le dépôt grâce à .gitkeep)
+pics/plat_*
