@@ -3,7 +3,7 @@
 Application web de restaurant en PHP / MySQL : les clients consultent le menu et contactent le restaurant, et l'équipe gère les plats depuis un espace réservé.
 
 ## Équipe
-- Najwa Abid 
+- najwaabid 
 ## Fonctionnalités
 - Visiteur : consulter l'accueil, le menu (avec filtre par catégorie) et la page « À propos », envoyer un message via le formulaire de contact, créer un compte, se connecter.
 - Membre connecté : mêmes pages que le visiteur, avec son nom affiché et un bouton de déconnexion. L'accès à l'espace de gestion lui est refusé (erreur 403).
@@ -26,8 +26,6 @@ Application web de restaurant en PHP / MySQL : les clients consultent le menu et
 - `utilisateurs` : comptes avec mot de passe haché et rôle (`admin` ou `client`).
 - `messages` : messages envoyés depuis le formulaire de contact.
 
-## Sécurité
-Mesures mises en place : requêtes préparées PDO partout, échappement de toutes les sorties HTML, jetons CSRF sur tous les formulaires POST (suppression et déconnexion comprises), mots de passe hachés (`password_hash`), session régénérée à la connexion, contrôle d'accès par rôle sur les pages de gestion, contrôle du type et de la taille des images uploadées (voir AUDIT.md).
 
 
 
